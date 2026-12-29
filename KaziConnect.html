@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>KaziConnect</title>
+        <link rel="stylesheet" href="styles.css">
+        <style>
+            nav a{
+                border: 1px solid black;
+                color: blue;
+                text-decoration: none;
+            }
+            nav{
+                background-color: navy blue;
+                padding: 20px;
+                margin: 0;
+                border: 2px solid black;
+
+            
+            }
+              nav ol{
+                list-style-type: none;
+                gap: 60px;
+                display: flex;
+                justify-content: center;
+              } 
+              nav a:hover{
+                background-color: light grey;
+                color: teal;
+              }
+            
+            body{
+                background-color: #f4f7fb;
+                font-family: sans-serif;
+                margin: 0;
+                padding: 30px;
+                border: 1px solid black;
+                color: black;
+            }
+            h1{
+                text-align: center;
+            }
+            p{
+                text-align: center;
+            }
+            footer{
+                background-color: teal;
+                text-align: center;
+                color: black;
+                padding: 20px;
+            }
+                .job-listings{
+                    display: grid;
+                    grid-template-columns: repeat(3, minmax(0,1fr));
+                    gap: 28px;
+                    max-width: 1600px;
+                    margin: 40px;
+                    padding: 20px;
+                }
+                .job-card{
+                    background-color: #ffffff;
+                    padding: 24px;
+                    border-radius: 12px;
+                    box-shadow: 0 4px 12px rgba(0,0,0,0.80);
+                }
+                .job-card h2{
+                    color: #123456;
+                }
+                .job-card button{
+                    background-color: #2563eb;
+                    color: white;
+                    padding: 10px 18px;
+                    border: none;
+                    border-radius: 6px;
+                    cursor: pointer;
+                }
+                /*Mobile layout*/
+                @media (max-width: 650px){
+                    .job-listings{
+                        grid-template-columns: 1fr;
+                    }
+                }
+
+            
+        </style>
+    </head>
+    <body>
+        <nav>
+            <ol>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#find jobs">Find jobs</a></li>
+                <li><a href="#internships">Internships</a></li>
+                <li><a href="#saved jobs">Saved jobs</a></li>
+                <li><a href="#sign in">Sign In</a></li>
+                <li><a href="#create account">Create Account</a></li>
+            </ol>
+        </nav>
+        <h1>Your next opportunity starts here!</h1>
+        <p>Discover jobs and internships that match your skill,interests and career goals.</p>
+        <div class="job-container">
+            <section class="job-listings">
+            <div class="job-card">
+                <h2>Frontend Developer</h2>
+                <p class="company">Tech Solutions Ltd</p>
+                <p class="location">Nakuru, Kenya</p>
+                <p class="job-type">Internship</p>
+                <p class="salary">Ksh 25000</p>
+                <p class="nature of work">On-site</p>
+                <p class="qualifications">Have a skill set of HTML,CSS,JAVASCRIPT & REACT.js</p>
+                <button onclick="window.print()">Apply Now</button>
+               </div>
+               <div class="job-card">
+                <h3>Graphic designer</h3>
+                <p class="company">Tech Solutions Ltd</p>
+                <p class="location">Nakuru, Kenya</p>
+                <p class="job-type">Internship</p>
+                <p class="salary">Ksh 25000</p>
+                <p class="nature of work">On-site</p>
+                <p class="qualifications">Be skilled enough to manuover around design</p>
+                <button onclick="window.print()">Apply Now</button>
+                <p id="message"></p>
+               </div>
+               <div class="job-card">
+                <h4>Growth and design strategist</h4>
+                <p class="company">Tech Solutions Ltd</p>
+                <p class="location">Nakuru, Kenya</p>
+                <p class="job-type">Full-time position</p>
+                <p class="salary">Ksh 120,000</p>
+                <p class="nature of work">On-site & remote</p>
+                <p class="qualifications">Effecient in both sales,marketing and design.</p>
+                <button onclick="window.print()">Apply Now</button>
+                <p id="message"></p>
+               </div>
+               <div class="job-card">
+                <h5>Web designer</h5>
+                <p class="company">Tech Solutions Ltd</p>
+                <p class="location">Nakuru, Kenya</p>
+                <p class="job-type">Full-time</p>
+                <p class="salary">Ksh 80,000</p>
+                <p class="nature of work">Remote</p>
+                <p class="qualifications">Familiar with all the languages of design.</p>
+                <button onclick="window.print()">Apply Now</button>
+                <p id="message"></p>
+               </div>
+               <div class="job-card">
+                <h6>Data analyst</h6>
+                <p class="company">Tech Solutions Ltd</p>
+                <p class="location">Nakuru, Kenya</p>
+                <p class="job-type">Full-time</p>
+                <p class="salary">Ksh 100,000</p>
+                <p class="nature of work">On-site & remote</p>
+                <p class="qualifications">An upto date portfolio with your recent projects</p>
+                <button onclick="window.print()">Apply Now</button>
+                <p id="message"></p>
+               </div>
+               <div class="job-card">
+                <h6>Project manager</h6>
+                <p class="company">Tech Solutions Ltd</p>
+                <p class="location">Nakuru, Kenya</p>
+                <p class="job-type">Full-time</p>
+                <p class="salary">Ksh 120,000</p>
+                <p class="nature of work">On-site & remote</p>
+                <P class="qualifications">Have a knowledge in design</P>
+                <button onclick="window.print()">Apply Now</button>
+                <p id="message"></p>
+               </div>
+        </div>
+    </section>
+        <footer>
+            <p>&copy: 2026 my website. All rights reserved</p>
+            <p>
+                <a href="privacy">Privacy policy</a>
+                <a href="terms & conditions">Terms & conditions</a>
+                <a href="contact">Contact us</a>
+            </p>
+        </footer>
+        <script>
+          const button=document.getElementById("applybutton");
+          const message=document.getElementById("message");
+          button.addEventListener("click", function() {
+            message.textContent="Always check-in for more opportunities posted on daily basis!"
+          })  
+        </script>
+          
+    </body>
+    </html>
